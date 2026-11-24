@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.4.0</span>
+    <span class="chip">v5.5.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -33,6 +33,18 @@
 <section>
   <div class="wrap prose">
     <div class="rel">
+
+      <article>
+        <h2>5.5.0</h2>
+        <p class="rel-title">【修复/优化】全模块深度排查修复与交互、导出及选择压力对齐优化</p>
+        <ul>
+          <li>样本管理与会话：修复「仅耐药」/「仅异常」筛选后未生效及子集导出错位问题，完善分析会话保存/载入稳健性</li>
+          <li>环形基因组与核心界面：优化环形基因组交互、标签避让与渲染细节；修复图表、质控、基因星座、裂解位点、对比面板与 3D 蛋白结构浏览边界问题，移除主观「良好匹配」文案</li>
+          <li>疫苗比对、引物与耐药：修复信号肽/糖基化边界、引物坐标对齐、耐药规则与批量汇总统计逻辑</li>
+          <li>报告导出：统一 Word / Excel / PDF / Markdown 列宽、位置排序与缺失态披露；PDF 耐药表改为自动换行单元格</li>
+          <li>系统发育与选择压力：修复多节段建树、Nextclade/骨架树放置与交互树可视化细节；修复 dN/dS 阳性区尾边界、annotate_region 信号肽偏移与离散位点匹配，以及窗口关闭阶段退出稳定性</li>
+        </ul>
+      </article>
 
       <article>
         <h2>5.4.0</h2>
@@ -142,16 +154,6 @@
         </ul>
       </article>
 
-      <article>
-        <h2>4.7.0</h2>
-        <p class="rel-title">【新功能】三大界面增强模块</p>
-        <ul>
-          <li>分析总览仪表盘：可点击卡片展示关键指标，点击跳转到对应详情视图</li>
-          <li>交互式图表面板：支持网页渲染与浏览器打开双模式</li>
-          <li>专业报告导出器：封面页 + 执行摘要 + 嵌入图表 + 参考文献附录</li>
-        </ul>
-      </article>
-
     </div>
 
     <p class="backline">← 回到 <a href="index.html">介绍页</a>，或查看 <a href="guide.html">使用说明</a>。</p>
@@ -162,7 +164,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.4.0</span>
+    <span>FluMutationAnalyzer v5.5.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>

@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="#">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.4.0</span>
+    <span class="chip">v5.5.0</span>
     <nav aria-label="页面导航">
       <a href="#capabilities">能力</a>
       <a href="#method">方法学</a>
@@ -27,7 +27,7 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="badge">v5.4.0 · Windows 桌面端 · 免安装</span>
+      <span class="badge">v5.5.0 · Windows 桌面端 · 免安装</span>
       <h1>流感病毒全基因组<br>变异分析工具</h1>
       <p class="lede">
         输入一份 8 节段 FASTA，一次跑完亚型鉴定、各节段翻译、542 条文献与 WHO 官方表验证位点的突变检测、
@@ -40,8 +40,8 @@
         <li>待分析序列全程不出本机</li>
       </ul>
       <div class="cta-row">
-        <a id="dl-link" class="btn btn-primary" href="https://share.weiyun.com/6XjHTZKZ"
-           target="_blank" rel="noopener">下载 v5.4.0 安装包</a>
+        <a id="dl-link" class="btn btn-primary" href="https://share.weiyun.com/SevHSQXJ"
+           target="_blank" rel="noopener">下载 v5.5.0 安装包</a>
         <a class="btn btn-ghost" href="guide.html">使用说明</a>
       </div>
       <p class="cta-note">
@@ -202,8 +202,8 @@
 
     <div class="cite">
       <h3>在论文或报告中引用本软件</h3>
-      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 5.4.0. 2026.</p>
-      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 5.4.0. 2026.</p>
+      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 5.5.0. 2026.</p>
+      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 5.5.0. 2026.</p>
       <p class="cite-note">
         获取地址：<a href="https://cnic-zx.github.io/flu-analyzer/">cnic-zx.github.io/flu-analyzer</a>
         （镜像：<a href="https://flu-analyzer-a8ujj54t9qv.qoder.zone">flu-analyzer-a8ujj54t9qv.qoder.zone</a>）。
@@ -224,7 +224,16 @@
 
     <div class="rel history">
       <article>
-        <h3>5.4.0 <span class="rel-now">当前版本</span></h3>
+        <h3>5.5.0 <span class="rel-now">当前版本</span></h3>
+        <p class="rel-title">【修复/优化】全模块深度排查修复与交互、导出及选择压力对齐优化</p>
+        <ul>
+          <li>修复「仅耐药」/「仅异常」样本筛选与子集导出；优化环形基因组交互与标签避让，修复图表、质控、星座、裂解、对比面板与 3D 视图边界问题</li>
+          <li>统一 Word / Excel / PDF / Markdown 导出对齐与缺失态披露，PDF 耐药表支持自动换行；修复疫苗比对、引物与耐药规则边界</li>
+          <li>修复系统发育多节段建树与选择压力 dN/dS 阳性区边界、信号肽偏移及离散抗原/RBS 注释，并提升窗口关闭阶段稳定性</li>
+        </ul>
+      </article>
+      <article>
+        <h3>5.4.0</h3>
         <p class="rel-title">【新增】季节性 HA 标记、糖基化标注、全节段进化树与数据交付增强</p>
         <ul>
           <li>位点库 528 → 542 行：新增季节性甲型 HA 经典抗原变异与受体结合标记 14 条（H3N2 Koel 7 关键位点、H1N1pdm09 D222G 等附 H1 括号双号）</li>
@@ -250,15 +259,6 @@
           <li>进化树不再导入即自动开建，改树页签点「建树」才跑；切换样本提速（比对结果进进程内缓存、选择压力面板挪后台）</li>
         </ul>
       </article>
-      <article>
-        <h3>5.1.0</h3>
-        <p class="rel-title">【修复】全面代码审查收口 —— 消除「把没读到的东西渲染成自信结论」这一类缺陷</p>
-        <ul>
-          <li>结果语义统一为五态：「没读到」(nocall) 不再计入异常数、不再染红</li>
-          <li>裂解位点 HPAI 判据改为连续碱性氨基酸 run + 位置敏感，修复真实低致病 H5 加 1 个替换即被判高致病</li>
-          <li>选择压力页明示「未运行 HyPhy FUBAR」；清除曾被误提交进仓库的 NCBI API Key</li>
-        </ul>
-      </article>
     </div>
   </div>
 </section>
@@ -268,7 +268,7 @@
     <p class="eyebrow">获取安装包</p>
     <h2>通过腾讯微云下载</h2>
     <p class="section-intro">
-      <a href="https://share.weiyun.com/6XjHTZKZ" target="_blank" rel="noopener">share.weiyun.com/6XjHTZKZ</a>
+      <a href="https://share.weiyun.com/SevHSQXJ" target="_blank" rel="noopener">share.weiyun.com/SevHSQXJ</a>
       —— 分享页可匿名打开，能看到文件与大小；<strong>点「普通下载」需用微信或 QQ 扫码登录后</strong>才会开始传输。
       不便登录（如单位终端管控、无微信/QQ 账号）请邮件联系
       <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>，注明单位与使用场景。
@@ -279,11 +279,11 @@
       <table class="spec">
         <caption class="visually-hidden">安装包规格</caption>
         <tbody>
-          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v5.4.0.exe</td></tr>
-          <tr><th scope="row">版本</th><td>5.4.0</td></tr>
+          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v5.5.0.exe</td></tr>
+          <tr><th scope="row">版本</th><td>5.5.0</td></tr>
           <tr><th scope="row">平台</th><td>Windows 10 / 11 · x64（无 macOS / Linux 版本）</td></tr>
-          <tr><th scope="row">体积</th><td>309,361,939 字节（约 295.03 MiB）</td></tr>
-          <tr><th scope="row">SHA-256</th><td class="mono">1c3950a3608d228e0e35ec7e4348372df48b0b9ae9b3846442937900d526e1ea</td></tr>
+          <tr><th scope="row">体积</th><td>309,417,786 字节（约 295.08 MiB）</td></tr>
+          <tr><th scope="row">SHA-256</th><td class="mono">e767f6fc5a7ea4527b5d0c07cfc24a0dc0657ab1a4c3867bd6fced5db72c649f</td></tr>
           <tr><th scope="row">安装方式</th><td>单文件可执行程序，免安装，双击运行</td></tr>
         </tbody>
       </table>
@@ -292,11 +292,11 @@
         <p><strong>安装包未做代码签名。</strong>首次运行时 Windows SmartScreen 可能弹出「Windows 已保护你的电脑」，这是未签名程序的正常提示，不代表文件被篡改：点击「更多信息」→「仍要运行」即可。部分杀毒软件也可能对 PyInstaller 单文件可执行程序报可疑；如单位有终端管控，请先走信息安全报备流程。</p>
       </div>
       <div class="notice">
-        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v5.4.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
+        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v5.5.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
       </div>
       <div class="notice">
         <p><strong>校验方法：</strong>在文件所在目录打开 PowerShell 执行
-        <code>Get-FileHash .\FluMutationAnalyzer_v5.4.0.exe -Algorithm SHA256</code>，
+        <code>Get-FileHash .\FluMutationAnalyzer_v5.5.0.exe -Algorithm SHA256</code>，
         结果应与上表逐字符一致。若不一致，请停止运行并邮件告知——说明你拿到的不是这个构建，或文件在传输中损坏。</p>
       </div>
     </div>
@@ -322,7 +322,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.4.0</span>
+    <span>FluMutationAnalyzer v5.5.0</span>
     <p class="local-note">
       本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。
     </p>
