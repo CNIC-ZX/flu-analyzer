@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.3.0</span>
+    <span class="chip">v5.4.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -33,6 +33,20 @@
 <section>
   <div class="wrap prose">
     <div class="rel">
+
+      <article>
+        <h2>5.4.0</h2>
+        <p class="rel-title">【新增】季节性 HA 标记、糖基化标注、全节段进化树与数据交付增强</p>
+        <ul>
+          <li>扩充季节性甲型 HA 经典抗原变异与受体结合标记 14 条（H3N2 Koel 7 关键位点 + F159S/F159Y/K160T；H1N1pdm09 D222G/K163Q/N129D/K130N 附 H1 括号双号），位点库由 528 行扩充至 542 行</li>
+          <li>HA 潜在 N-糖基化位点（N-X-S/T）自动扫描与抗原区标注，「疫苗株对比」面板与导出报告直观展示糖基化位点增失</li>
+          <li>进化树模块支持全 8 节段切换建树（HA 骨架树放置 + NA/PB2/PB1/PA/NP/M/NS 样本从头建树）</li>
+          <li>扩充 WHO H3N2（2 套）与乙型流感 Victoria/Yamagata 谱系分型引物/探针共 10 条，支持 CSV / JSON / FASTA 多格式导入导出</li>
+          <li>分析会话支持保存/载入（.json）；单样本模式下自动隐藏群体摘要与时间趋势 Tab；左侧样本列表支持按名称/突变/Clade/耐药/异常筛选及子集导出（Excel/TSV/CSV/FASTA）</li>
+          <li>支持机器可读 TSV / CSV 扁平明细导出；引文复核升级 10 条至 verified</li>
+          <li>修复：补齐图表、时间趋势、选择压力、群体摘要面板的清空逻辑，移除位点表上方已过时的静态提示文案</li>
+        </ul>
+      </article>
 
       <article>
         <h2>5.3.0</h2>
@@ -138,18 +152,6 @@
         </ul>
       </article>
 
-      <article>
-        <h2>4.6.19</h2>
-        <p class="rel-title">【修复】全面代码审计，修复 30 个问题</p>
-        <ul>
-          <li>修复 PB2/PB1 键冲突导致 PB2 永远无法被识别</li>
-          <li>修复 HA1 位置 0 的边界判断导致漂移基线分析被跳过</li>
-          <li>修复所有亚型都按 H3 抗原位点判读的问题，改为按实际亚型查找</li>
-          <li>修复基因星座负权重被当成奖励、耐药去重失效、报告表头与数据列序不匹配</li>
-          <li>清理临时文件泄漏与强制杀线程，改为合作式取消</li>
-        </ul>
-      </article>
-
     </div>
 
     <p class="backline">← 回到 <a href="index.html">介绍页</a>，或查看 <a href="guide.html">使用说明</a>。</p>
@@ -160,7 +162,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.3.0</span>
+    <span>FluMutationAnalyzer v5.4.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>

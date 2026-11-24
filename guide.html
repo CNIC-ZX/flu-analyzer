@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.3.0</span>
+    <span class="chip">v5.4.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -55,7 +55,7 @@ AGCTTA...（核苷酸序列）
       <li><strong>打开文件</strong>：点工具栏「📂 打开」，或按 <kbd>Ctrl</kbd> + <kbd>O</kbd>；也可以直接把 FASTA 拖到窗口里。</li>
       <li><strong>等自动分析跑完</strong>：软件依次完成亚型识别 → 8 节段翻译 → 位点比对 → 耐药判读 → 谱系定位。进化树不自动构建，需要时在树页签点「建树」才跑。工具栏右侧显示「✅ 全部分析完成」即为结束。</li>
       <li><strong>看「分析总览」</strong>：样本信息、异常位点数、耐药标记与关键发现都在这一屏。点卡片会跳到对应的详情视图。</li>
-      <li><strong>逐个视图核对</strong>：突变位点总表看具体替换，谱系定位看它落在哪个 clade，进化树（勾选要建树的样本、点「建树」后）看它落在哪个分支。</li>
+      <li><strong>逐个视图核对</strong>：突变位点总表看具体替换，谱系定位看它落在哪个 clade，进化树（可切换 8 个节段，勾选要建树的样本、点「建树」后）看它落在哪个分支。</li>
       <li><strong>导出报告</strong>：点「📤 导出」或用 <kbd>Ctrl</kbd> + <kbd>M</kbd> / <kbd>D</kbd> / <kbd>E</kbd> 出 Markdown / Word / Excel。</li>
     </ol>
 
@@ -97,7 +97,9 @@ AGCTTA...（核苷酸序列）
     <h2 id="batch">五、批量分析</h2>
     <ul>
       <li>「📁 批量」一次选择多个文件，或一次拖入多个文件。</li>
-      <li>分析完成后「群体摘要」与「时间趋势」会自动填充。</li>
+      <li>分析完成后「群体摘要」会自动填充，「时间趋势」在点开页签时计算；单样本模式下这两个页签自动隐藏。</li>
+      <li>分析会话可保存/载入（.json），下次打开接着看。</li>
+      <li>左侧样本列表支持按名称/突变/Clade/耐药/异常筛选，筛出的子集可导出 Excel / TSV / CSV / FASTA；全部明细另有机器可读的 TSV / CSV 扁平导出。</li>
       <li>批量样本数较多时建议内存 8GB 以上。</li>
       <li>某个样本失败不会带走整批：失败样本会被标出，其余结果照常产出。</li>
     </ul>
@@ -109,7 +111,7 @@ AGCTTA...（核苷酸序列）
       <li><strong>Nextclade CLI</strong> —— 谱系定位。缺失时使用内置突变匹配分类器。</li>
       <li><strong>MAFFT</strong> —— 多序列比对，已随包捆绑。</li>
     </ul>
-    <p>选择压力页显示的 dN/dS 类数字来自<strong>内置 Nei–Gojobori 计数 + Fisher 精确检验</strong>；软件不运行 HyPhy FUBAR，界面上也直接写明了这一点。位点表共 528 行：Suttie 2019 八张实验验证表（297 行）加 WHO NAI 耐药表（177 行）与 PA 巴洛沙韦表（54 行），位号靠双序列比对换算。</p>
+    <p>选择压力页显示的 dN/dS 类数字来自<strong>内置 Nei–Gojobori 计数 + Fisher 精确检验</strong>；软件不运行 HyPhy FUBAR，界面上也直接写明了这一点。位点表共 542 行：Suttie 2019 八张实验验证表（297 行）、WHO NAI 耐药表（177 行）、PA 巴洛沙韦表（54 行）与季节性甲型 HA 标记（14 行），位号靠双序列比对换算。</p>
 
     <p class="backline">← 回到 <a href="index.html">介绍页</a>，或查看 <a href="changelog.html">更新日志</a>。</p>
   </div>
@@ -119,7 +121,7 @@ AGCTTA...（核苷酸序列）
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.3.0</span>
+    <span>FluMutationAnalyzer v5.4.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>
