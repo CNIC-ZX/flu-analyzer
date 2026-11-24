@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>FluMutationAnalyzer — 流感病毒全基因组变异分析工具</title>
-<meta name="description" content="FluMutationAnalyzer 是面向流感病毒全基因组序列的 Windows 桌面端分析工具：亚型鉴定、8 节段翻译、297 条文献验证位点的突变检测、耐药分析、选择压力评估与谱系定位，结果可导出 Word / Excel / Markdown 报告。">
+<meta name="description" content="FluMutationAnalyzer 是面向流感病毒全基因组序列的 Windows 桌面端分析工具：亚型鉴定、8 节段翻译、528 条文献与 WHO 官方表验证位点的突变检测、耐药分析、选择压力评估与谱系定位，结果可导出 Word / Excel / Markdown 报告。">
 <link rel="stylesheet" href="assets/css/site.css">
 </head>
 <body>
@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="#">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.2.0</span>
+    <span class="chip">v5.3.0</span>
     <nav aria-label="页面导航">
       <a href="#capabilities">能力</a>
       <a href="#method">方法学</a>
@@ -27,10 +27,10 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="badge">v5.2.0 · Windows 桌面端 · 免安装</span>
+      <span class="badge">v5.3.0 · Windows 桌面端 · 免安装</span>
       <h1>流感病毒全基因组<br>变异分析工具</h1>
       <p class="lede">
-        输入一份 8 节段 FASTA，一次跑完亚型鉴定、各节段翻译、297 条文献验证位点的突变检测、
+        输入一份 8 节段 FASTA，一次跑完亚型鉴定、各节段翻译、528 条文献与 WHO 官方表验证位点的突变检测、
         耐药分析、选择压力评估与谱系定位，结果导出 Word / Excel / Markdown 报告。
       </p>
       <ul class="facts">
@@ -40,8 +40,8 @@
         <li>待分析序列全程不出本机</li>
       </ul>
       <div class="cta-row">
-        <a id="dl-link" class="btn btn-primary" href="https://share.weiyun.com/kZKYw9Jg"
-           target="_blank" rel="noopener">下载 v5.2.0 安装包</a>
+        <a id="dl-link" class="btn btn-primary" href="https://share.weiyun.com/p4XicUZY"
+           target="_blank" rel="noopener">下载 v5.3.0 安装包</a>
         <a class="btn btn-ghost" href="guide.html">使用说明</a>
       </div>
       <p class="cta-note">
@@ -50,7 +50,7 @@
         <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>。
       </p>
       <dl class="hero-stats">
-        <div><dt>297</dt><dd>条位点记录<br>HA 91 / NA 49 / 内部 157</dd></div>
+        <div><dt>528</dt><dd>条位点记录<br>HA 91 / NA 226 / 内部 211</dd></div>
         <div><dt>15</dt><dd>个分析视图<br>从序列质控到谱系定位</dd></div>
         <div><dt>8</dt><dd>个基因组节段<br>全基因组而非仅 HA/NA</dd></div>
         <div><dt>3</dt><dd>种报告格式<br>Word / Excel / Markdown</dd></div>
@@ -65,7 +65,7 @@
     <h2>十五个视图，覆盖从质控到谱系判读的全流程</h2>
     <p class="section-intro">
       下列每一项都对应软件里的一个实际视图。单样本与批量样本共用同一套视图，
-      批量分析后群体摘要与时间趋势会自动填充。
+      批量分析后群体摘要自动填充，时间趋势在点开页签时计算。
     </p>
 
     <div class="group">
@@ -80,8 +80,8 @@
     <div class="group">
       <h3>变异与耐药</h3>
       <div class="cards">
-        <div class="card"><div class="card-icon" aria-hidden="true">📋</div><h4>突变位点总表</h4><p>297 条位点记录，单一来源 Suttie 2019 八张实验验证表；HA 主号 H3（H5 样本括号另给 H5 号）、NA 只给 N2 号、内部蛋白 GD96 全长号三套编号帧，每条附功能影响与参考文献。</p></div>
-        <div class="card"><div class="card-icon" aria-hidden="true">💊</div><h4>耐药位点</h4><p>NA 抑制剂（奥司他韦、扎那米韦、帕拉米韦）与 M2 离子通道耐药位点，附 N1 习惯号与本表 N2 号的对应说明。</p></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">📋</div><h4>突变位点总表</h4><p>528 条位点记录：Suttie 2019 八张实验验证表（297 行）+ WHO GISRS NAI 耐药表（177 行）+ PA 巴洛沙韦表（54 行）。HA 主号 H3（H5 样本括号另给 H5 号）、NA 主号 N2（N1 样本括号附 N1 习惯号、B 型附 N2 对照号）、内部蛋白 GD96 全长号，每条附功能影响与参考文献。</p></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">💊</div><h4>耐药位点</h4><p>NA 抑制剂（奥司他韦、扎那米韦、帕拉米韦）、PA 巴洛沙韦（I38T 等）与 M2 离子通道耐药位点；季节性甲型与 B 型同样覆盖，N1 样本括号附带 N1 习惯位号。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">📈</div><h4>突变位点分类统计</h4><p>按变异类别与宿主标志的分布图表，配基因组浏览器风格的位点图谱。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">✂️</div><h4>裂解位点</h4><p>HA 裂解位点序列展示与 HPAI / LPAI 判定，按连续碱性氨基酸 run 与位置敏感判据。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">🎯</div><h4>引物检查</h4><p>引物与目标序列的匹配检查。</p></div>
@@ -92,7 +92,7 @@
     <div class="group">
       <h3>进化与谱系</h3>
       <div class="cards">
-        <div class="card"><div class="card-icon" aria-hidden="true">🌳</div><h4>进化树</h4><p>骨架树加样本放置的系统发育视图；导入不自动建树，在树页签点「建树」才跑 IQ-TREE，支持按分支与性状着色、导出 PNG / SVG / PDF / HTML。</p></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🌳</div><h4>进化树</h4><p>骨架树加样本放置的系统发育视图；导入不自动建树，在树页签勾选要建树的样本后点「建树」才跑 IQ-TREE，支持按分支与性状着色、导出 PNG / SVG / PDF / HTML。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">🧭</div><h4>谱系定位</h4><p>基于 Nextclade 数据集与内置分类器的 clade 分配；无官方数据集的亚型回退内置分类器并说明，不支持的亚型自动隐藏该视图。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">✨</div><h4>基因星座</h4><p>列出这组已知星座标志物里检出了哪几条（只报检出、不做加权评分）。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">📅</div><h4>时间趋势</h4><p>按采样时间展开的趋势分析，用于批量样本的时间序列观察。</p></div>
@@ -119,8 +119,8 @@
     </p>
     <div class="method">
       <div class="method-item">
-        <h4>位点表单一来源，位号靠比对换算</h4>
-        <p>运行时位点表为 <strong>Suttie 2019 八张实验验证表</strong>（297 行）单源。位号换算走样本与编号基准株的<strong>双序列比对</strong>；落在比对空隙里的位号一律判「未评估」并给出可见原因，<strong>不退化成「野生型」</strong>。位点分级（红/橙/黄）已彻底取消——它从来不是文献给的。</p>
+        <h4>位点表三个来源，位号靠比对换算</h4>
+        <p>运行时位点表共 <strong>528 行</strong>：<strong>Suttie 2019 八张实验验证表</strong>（297 行）、<strong>WHO GISRS AVWG NAI 耐药汇总表</strong>（2023-03-07，177 行）与 <strong>PA 巴洛沙韦表</strong>（2026-06-30，54 行）。位号换算走样本与编号基准株的<strong>双序列比对</strong>；落在比对空隙里的位号一律判「未评估」并给出可见原因，<strong>不退化成「野生型」</strong>。位点分级（红/橙/黄）已彻底取消——它从来不是文献给的。</p>
       </div>
       <div class="method-item">
         <h4>选择压力：内置实现，未运行 HyPhy FUBAR</h4>
@@ -154,11 +154,13 @@
     <div class="src-grid">
       <div class="src">
         <h3>位点判读的文献依据</h3>
-        <p>内置位点表 <strong>297 行</strong>，单一来源 Suttie 2019《影响禽流感 A 病毒生物学特性的
-        分子标记清单》（<em>Virus Genes</em>）八张实验验证表。配套 <strong>330 条</strong>文献映射：
-        <strong>307 条</strong>带 PMID / DOI（verified），<strong>23 条</strong>标「出处未确证」
-        （只标注、不补全）。导出报告在每条突变后给出引用行；未确证的引用在行尾带
-        <code>⚠️ 出处未确证</code>。标签只说明"这条依据可不可信"，不改变位点本身的检出结果。</p>
+        <p>内置位点表 <strong>528 行</strong>：Suttie 2019《影响禽流感 A 病毒生物学特性的
+        分子标记清单》（<em>Virus Genes</em>）八张实验验证表 297 行，加 WHO GISRS AVWG
+        NAI 耐药汇总表（2023-03-07）177 行与 PA 巴洛沙韦表（2026-06-30）54 行。
+        配套 <strong>468 条</strong>文献映射：<strong>428 条</strong>带 PMID / DOI（verified），
+        <strong>40 条</strong>标「出处未确证」（只标注、不补全）。导出报告在每条突变后给出引用行；
+        未确证的引用在行尾带 <code>⚠️ 出处未确证</code>。标签只说明"这条依据可不可信"，
+        不改变位点本身的检出结果。</p>
       </div>
       <div class="src">
         <h3>疫苗株推荐</h3>
@@ -175,7 +177,9 @@
       </div>
       <div class="src">
         <h3>编号帧与「未评估」</h3>
-        <p>HA 用 H3 编号（H5 样本括号另给 H5 号）、NA 只给 N2 号、内部蛋白给 GD96 全长号。
+        <p>HA 用 H3 编号（H5 样本括号另给 H5 号）；NA 主号 N2，N1 样本括号附带 N1 习惯号
+        （如 274（N1 275）），B 型 NA 括号附带 N2 对照号；内部蛋白给 GD96 全长号；
+        B 型 NA / PA 另有独立编号帧（B_NA / B_PA）。
         位号换算靠双序列比对；落在比对空隙里的位号判「未评估」并给原因。
         旧表时代那批"修补清单"（历史位点、众数残基降级等）已随位点库换代一并退役，
         新表的位号由比对换算、帧参考由测试从磁盘重算核验，那两个病按构造不再发生。</p>
@@ -195,8 +199,8 @@
 
     <div class="cite">
       <h3>在论文或报告中引用本软件</h3>
-      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 5.2.0. 2026.</p>
-      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 5.2.0. 2026.</p>
+      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 5.3.0. 2026.</p>
+      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 5.3.0. 2026.</p>
       <p class="cite-note">
         获取地址：<a href="https://cnic-zx.github.io/flu-analyzer/">cnic-zx.github.io/flu-analyzer</a>
         （镜像：<a href="https://flu-analyzer-a8ujj54t9qv.qoder.zone">flu-analyzer-a8ujj54t9qv.qoder.zone</a>）。
@@ -217,7 +221,16 @@
 
     <div class="rel history">
       <article>
-        <h3>5.2.0 <span class="rel-now">当前版本</span></h3>
+        <h3>5.3.0 <span class="rel-now">当前版本</span></h3>
+        <p class="rel-title">【新增】接入 WHO 官方耐药表，季节性与 B 型耐药检测补齐</p>
+        <ul>
+          <li>位点库 297 → 528 行：新增 WHO GISRS NAI 耐药表（177 行）与 PA 巴洛沙韦表（54 行）；季节性甲型与 B 型的 NA 抑制剂、PA 巴洛沙韦（I38T 等）耐药检测完整覆盖</li>
+          <li>N1 样本位号括号附带 N1 习惯号（如 274（N1 275）），B 型 NA 括号附 N2 对照号；新增 B_NA / B_PA 独立编号帧</li>
+          <li>进化树建树前可勾选样本子集；修复分析 B 型后清除或切换亚型时旧树残留；批量分析不再饿死界面、时间趋势改懒加载、群体 dN/dS 改后台预取</li>
+        </ul>
+      </article>
+      <article>
+        <h3>5.2.0</h3>
         <p class="rel-title">【重构】位点库换代 Suttie 2019 单源 + 产品减法收口</p>
         <ul>
           <li>位点表改为 Suttie 2019 八张实验验证表（297 行）单源；位号统一三套编号帧、换算走双序列比对；位点分级（红橙黄）彻底取消</li>
@@ -242,14 +255,6 @@
           <li>批量分析修复"卡在 60%"的管道死锁</li>
         </ul>
       </article>
-      <article>
-        <h3>4.9.0</h3>
-        <p class="rel-title">进化树模块全面修复与优化</p>
-        <ul>
-          <li>修复 IQ-TREE 工具路径未传递导致静默降级为内置 NJ 法</li>
-          <li>从 Nextclade 数据集重建骨架代表株序列，新增建树进度提示</li>
-        </ul>
-      </article>
     </div>
   </div>
 </section>
@@ -259,7 +264,7 @@
     <p class="eyebrow">获取安装包</p>
     <h2>通过腾讯微云下载</h2>
     <p class="section-intro">
-      <a href="https://share.weiyun.com/kZKYw9Jg" target="_blank" rel="noopener">share.weiyun.com/kZKYw9Jg</a>
+      <a href="https://share.weiyun.com/p4XicUZY" target="_blank" rel="noopener">share.weiyun.com/p4XicUZY</a>
       —— 分享页可匿名打开，能看到文件与大小；<strong>点「普通下载」需用微信或 QQ 扫码登录后</strong>才会开始传输。
       不便登录（如单位终端管控、无微信/QQ 账号）请邮件联系
       <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>，注明单位与使用场景。
@@ -270,11 +275,11 @@
       <table class="spec">
         <caption class="visually-hidden">安装包规格</caption>
         <tbody>
-          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v5.2.0.exe</td></tr>
-          <tr><th scope="row">版本</th><td>5.2.0</td></tr>
+          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v5.3.0.exe</td></tr>
+          <tr><th scope="row">版本</th><td>5.3.0</td></tr>
           <tr><th scope="row">平台</th><td>Windows 10 / 11 · x64（无 macOS / Linux 版本）</td></tr>
-          <tr><th scope="row">体积</th><td>311,919,866 字节（约 297.47 MiB）</td></tr>
-          <tr><th scope="row">SHA-256</th><td class="mono">992b329c931ad299f8a62127161713c5c868cfc85f5b6a6d48eeb223549ec800</td></tr>
+          <tr><th scope="row">体积</th><td>309,322,926 字节（约 294.99 MiB）</td></tr>
+          <tr><th scope="row">SHA-256</th><td class="mono">0726b8540b779338a4c317828f2d9333862b55f4aa643eca0008b10b0d66df31</td></tr>
           <tr><th scope="row">安装方式</th><td>单文件可执行程序，免安装，双击运行</td></tr>
         </tbody>
       </table>
@@ -283,11 +288,11 @@
         <p><strong>安装包未做代码签名。</strong>首次运行时 Windows SmartScreen 可能弹出「Windows 已保护你的电脑」，这是未签名程序的正常提示，不代表文件被篡改：点击「更多信息」→「仍要运行」即可。部分杀毒软件也可能对 PyInstaller 单文件可执行程序报可疑；如单位有终端管控，请先走信息安全报备流程。</p>
       </div>
       <div class="notice">
-        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v5.2.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
+        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v5.3.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
       </div>
       <div class="notice">
         <p><strong>校验方法：</strong>在文件所在目录打开 PowerShell 执行
-        <code>Get-FileHash .\FluMutationAnalyzer_v5.2.0.exe -Algorithm SHA256</code>，
+        <code>Get-FileHash .\FluMutationAnalyzer_v5.3.0.exe -Algorithm SHA256</code>，
         结果应与上表逐字符一致。若不一致，请停止运行并邮件告知——说明你拿到的不是这个构建，或文件在传输中损坏。</p>
       </div>
     </div>
@@ -313,7 +318,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.2.0</span>
+    <span>FluMutationAnalyzer v5.3.0</span>
     <p class="local-note">
       本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。
     </p>

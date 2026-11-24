@@ -12,7 +12,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.2.0</span>
+    <span class="chip">v5.3.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -33,6 +33,20 @@
 <section>
   <div class="wrap prose">
     <div class="rel">
+
+      <article>
+        <h2>5.3.0</h2>
+        <p class="rel-title">【新增】接入 WHO 官方耐药表，季节性与 B 型耐药检测补齐</p>
+        <ul>
+          <li>接入 WHO GISRS AVWG 两张官方抗病毒耐药汇总表（NAI 2023-03-07 177 行 + PA 巴洛沙韦 2026-06-30 54 行），位点库由 297 行扩充至 528 行</li>
+          <li>季节性甲型（H1N1pdm09 / H3N2）与 B 型流感现已完整覆盖 NA 抑制剂及 PA 巴洛沙韦（I38T 等）耐药检测；新增 B_NA / B_PA 独立编号帧与地标校验</li>
+          <li>N1 样本位号参照 H5 口径在括号内附带 N1 习惯位号（如 274（N1 275）），B 型 NA 括号附带 N2 对照号</li>
+          <li>移除「不评估巴洛沙韦 / NA 151」静态免责声明；PDF 参考文献跨页时每页顶部自动重复可信度图例</li>
+          <li>进化树建树前支持在左侧「样本管理」勾选样本子集；修复分析 B 型后点击清除或切换 H7N9 时旧进化树残留未清空的问题</li>
+          <li>性能：批量分析线程池并发收口至 2 避免饿死 GUI；时间趋势页签改懒加载；群体 dN/dS 改后台预取不再冻结主线程</li>
+          <li>工程：完善无 GUI 命令行入口 flu_analyzer.py（支持 single 导出 Markdown/JSON、batch 多进程并行输出 TSV/JSON 汇总）</li>
+        </ul>
+      </article>
 
       <article>
         <h2>5.2.0</h2>
@@ -136,18 +150,6 @@
         </ul>
       </article>
 
-      <article>
-        <h2>4.6.18</h2>
-        <p class="rel-title">【重构】全面架构优化与代码质量提升</p>
-        <ul>
-          <li>拆分巨型版本文件为版本号 / 变更日志 / 坐标三份，提取共享配色、异常层级、亚型推断模块</li>
-          <li>耐药规则匹配从主窗口迁出，消除分析层对界面层的依赖倒置</li>
-          <li>统一后分析管道，消除三处重复的四阶段调用链</li>
-          <li>移除开发者机器的硬编码路径，改为相对搜索 + 环境变量</li>
-          <li>补齐测试基础设施（pytest 配置与依赖清单）</li>
-        </ul>
-      </article>
-
     </div>
 
     <p class="backline">← 回到 <a href="index.html">介绍页</a>，或查看 <a href="guide.html">使用说明</a>。</p>
@@ -158,7 +160,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.2.0</span>
+    <span>FluMutationAnalyzer v5.3.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>
