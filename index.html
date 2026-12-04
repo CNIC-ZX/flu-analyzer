@@ -6,13 +6,15 @@
 <title>FluMutationAnalyzer — 流感病毒全基因组变异分析工具</title>
 <meta name="description" content="FluMutationAnalyzer 是面向流感病毒全基因组序列的 Windows 桌面端分析工具：亚型鉴定、8 节段翻译、542 条文献与 WHO 官方表验证位点的突变检测、耐药分析、选择压力评估与谱系定位，结果可导出 Word / Excel / Markdown 报告。">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%230071e3' stroke-width='4' stroke-dasharray='16 6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/js/site.js" defer></script>
 </head>
 <body>
 
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="#">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.5.0</span>
+    <span class="chip">v6.0.0</span>
     <nav aria-label="页面导航">
       <a href="#capabilities">能力</a>
       <a href="#method">方法学</a>
@@ -27,8 +29,8 @@
 <section class="hero">
   <div class="wrap hero-grid">
     <div class="hero-copy">
-      <span class="badge">v5.5.0 · Windows 桌面端 · 免安装</span>
-      <h1>流感病毒全基因组<br>变异分析工具</h1>
+      <span class="badge">v6.0.0 · Windows 桌面端 · 免安装</span>
+      <h1>流感病毒全基因组<br><span class="grad">变异分析工具</span></h1>
       <p class="lede">
         输入一份 8 节段 FASTA，一次跑完亚型鉴定、各节段翻译、542 条文献与 WHO 官方表验证位点的突变检测、
         耐药分析、选择压力评估与谱系定位，结果导出 Word / Excel / Markdown 报告。
@@ -40,15 +42,32 @@
         <li>待分析序列全程不出本机</li>
       </ul>
       <div class="cta-row">
-        <a id="dl-link" class="btn btn-primary" href="https://share.weiyun.com/SevHSQXJ"
-           target="_blank" rel="noopener">下载 v5.5.0 安装包</a>
+        <a id="dl-link" class="btn btn-primary" href="https://github.com/CNIC-ZX/flu-analyzer/releases/download/v6.0.0/FluMutationAnalyzer_v6.0.0.exe"
+           target="_blank" rel="noopener">下载 v6.0.0 安装包（免登录）</a>
         <a class="btn btn-ghost" href="guide.html">使用说明</a>
       </div>
       <p class="cta-note">
-        安装包托管在腾讯微云，需用微信或 QQ 登录后下载。
-        下载后请按<a href="#get">下方校验值</a>核对完整性；不便登录请邮件联系
+        直链托管在 GitHub Releases，<strong>无需登录</strong>；备用微云下载见<a href="#get">获取安装包</a>一节（需微信/QQ 登录）。
+        下载后请按<a href="#get">下方校验值</a>核对完整性；遇到问题请邮件联系
         <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>。
       </p>
+      <div class="hero-visual" aria-hidden="true">
+        <svg viewBox="0 0 200 200" role="presentation">
+          <g class="ring-spin">
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-1)" stroke-dasharray="56.55 446.11" stroke-dashoffset="0" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-2)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-62.83" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-3)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-125.66" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-4)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-188.50" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-5)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-251.33" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-6)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-314.16" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-7)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-376.99" transform="rotate(-90 100 100)"/>
+            <circle cx="100" cy="100" r="80" fill="none" stroke-width="10" stroke-linecap="round" style="stroke:var(--seg-8)" stroke-dasharray="56.55 446.11" stroke-dashoffset="-439.82" transform="rotate(-90 100 100)"/>
+          </g>
+          <circle cx="100" cy="100" r="58" fill="none" stroke="rgba(0,0,0,0.08)" stroke-width="1"/>
+          <text x="100" y="98" text-anchor="middle" font-size="40" font-weight="700" fill="#1d1d1f" letter-spacing="-1">8</text>
+          <text x="100" y="122" text-anchor="middle" font-size="10" fill="#6e6e73" letter-spacing="2">节段 · 全基因组</text>
+        </svg>
+      </div>
       <dl class="hero-stats">
         <div><dt>542</dt><dd>条位点记录<br>HA 105 / NA 226 / 内部 211</dd></div>
         <div><dt>15</dt><dd>个分析视图<br>从序列质控到谱系定位</dd></div>
@@ -59,7 +78,7 @@
   </div>
 </section>
 
-<section id="capabilities">
+<section id="capabilities" class="alt">
   <div class="wrap">
     <p class="eyebrow">分析能力</p>
     <h2>十五个视图，覆盖从质控到谱系判读的全流程</h2>
@@ -68,6 +87,8 @@
       批量分析后群体摘要自动填充，时间趋势在点开页签时计算。
       分析会话可保存/载入（.json），样本列表支持按名称/突变/Clade/耐药/异常筛选并导出子集，
       明细另有机器可读的 TSV / CSV 扁平导出。
+      6.0.0 起界面换用浅色/深色双主题与四组段式导航；批量分析改多核子进程引擎，
+      150+ 株大批量导入不再卡死界面。
     </p>
 
     <div class="group">
@@ -86,7 +107,7 @@
         <div class="card"><div class="card-icon" aria-hidden="true">💊</div><h4>耐药位点</h4><p>NA 抑制剂（奥司他韦、扎那米韦、帕拉米韦）、PA 巴洛沙韦（I38T 等）与 M2 离子通道耐药位点；季节性甲型与 B 型同样覆盖，N1 样本括号附带 N1 习惯位号。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">📈</div><h4>突变位点分类统计</h4><p>按变异类别与宿主标志的分布图表，配基因组浏览器风格的位点图谱。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">✂️</div><h4>裂解位点</h4><p>HA 裂解位点序列展示与 HPAI / LPAI 判定，按连续碱性氨基酸 run 与位置敏感判据。</p></div>
-        <div class="card"><div class="card-icon" aria-hidden="true">🎯</div><h4>引物检查</h4><p>引物与目标序列的匹配检查；内置 WHO H3N2（2 套）与乙型 Victoria/Yamagata 谱系分型引物/探针共 10 条，支持 CSV / JSON / FASTA 多格式导入导出。</p></div>
+        <div class="card"><div class="card-icon" aria-hidden="true">🎯</div><h4>引物检查</h4><p>引物与目标序列的匹配检查；内置 74 条权威引物/探针（WHO 2021、中国国家流感中心 CNIC、CDC、GB/T 国家标准与同行评审文献），全部附机器核验的 PMID/DOI/官方来源编号，界面与导出带可见「来源」列；支持 CSV / JSON / FASTA 多格式导入导出。</p></div>
         <div class="card"><div class="card-icon" aria-hidden="true">🧬</div><h4>环形基因组</h4><p>8 个节段的环形视图，可按变异类别筛选显示。</p></div>
       </div>
     </div>
@@ -160,8 +181,8 @@
         分子标记清单》（<em>Virus Genes</em>）八张实验验证表 297 行，WHO GISRS AVWG
         NAI 耐药汇总表（2023-03-07）177 行、PA 巴洛沙韦表（2026-06-30）54 行，
         加季节性甲型 HA 经典抗原变异与受体结合标记 14 行。
-        配套 <strong>474 条</strong>文献映射：<strong>444 条</strong>带 PMID / DOI（verified），
-        <strong>30 条</strong>标「出处未确证」（只标注、不补全）。导出报告在每条突变后给出引用行；
+        配套 <strong>474 条</strong>文献映射：<strong>465 条</strong>带 PMID / DOI（verified），
+        <strong>9 条</strong>标「出处未确证」（只标注、不补全）。导出报告在每条突变后给出引用行；
         未确证的引用在行尾带 <code>⚠️ 出处未确证</code>。标签只说明"这条依据可不可信"，
         不改变位点本身的检出结果。</p>
       </div>
@@ -189,7 +210,8 @@
       </div>
       <div class="src">
         <h3>3D 结构视图</h3>
-        <p>结构文件按需从 RCSB / EBI 拉取公开数据，优先使用本地缓存；
+        <p>3D 蛋白结构浏览支持基于序列比对的 H3/N2→PDB 精确残基映射、6 类语义色彩标注、
+        单链/表面/标签快速切换与浅色/纯白 2× 高清图导出；结构文件按需从 RCSB / EBI 拉取并本地持久化缓存。
         除结构拉取与参考序列更新外，软件没有其他网络依赖。</p>
       </div>
       <div class="src">
@@ -202,8 +224,8 @@
 
     <div class="cite">
       <h3>在论文或报告中引用本软件</h3>
-      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 5.5.0. 2026.</p>
-      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 5.5.0. 2026.</p>
+      <p class="cite-line">赵翔. FluMutationAnalyzer: 流感病毒全基因组变异分析工具 [计算机程序]. 版本 6.0.0. 2026.</p>
+      <p class="cite-line">Zhao X. FluMutationAnalyzer: A Desktop Tool for Influenza Virus Whole-Genome Mutation Analysis [Computer software]. Version 6.0.0. 2026.</p>
       <p class="cite-note">
         获取地址：<a href="https://cnic-zx.github.io/flu-analyzer/">cnic-zx.github.io/flu-analyzer</a>
         （镜像：<a href="https://flu-analyzer-a8ujj54t9qv.qoder.zone">flu-analyzer-a8ujj54t9qv.qoder.zone</a>）。
@@ -213,7 +235,7 @@
   </div>
 </section>
 
-<section id="history">
+<section id="history" class="alt">
   <div class="wrap">
     <p class="eyebrow">版本历史</p>
     <h2>它是怎么一路长成现在这样的</h2>
@@ -224,7 +246,16 @@
 
     <div class="rel history">
       <article>
-        <h3>5.5.0 <span class="rel-now">当前版本</span></h3>
+        <h3>6.0.0 <span class="rel-now">当前版本</span></h3>
+        <p class="rel-title">【界面重构】双主题新界面 + 多核批量引擎 + 引物库与 3D 结构升级</p>
+        <ul>
+          <li>全新浅色/深色双主题与四组段式导航、内置矢量图标；多核子进程批量引擎修复 150+ 株大批量导入卡死</li>
+          <li>引物库扩充至 74 条权威引物/探针（WHO/CNIC/CDC/GB/T/文献），全部附机器核验来源编号与可见「来源」列</li>
+          <li>3D 结构 H3/N2→PDB 精确残基映射、6 类语义色彩与 2× 高清导出；时间趋势热图与群体摘要谱系分布图修复</li>
+        </ul>
+      </article>
+      <article>
+        <h3>5.5.0</h3>
         <p class="rel-title">【修复/优化】全模块深度排查修复与交互、导出及选择压力对齐优化</p>
         <ul>
           <li>修复「仅耐药」/「仅异常」样本筛选与子集导出；优化环形基因组交互与标签避让，修复图表、质控、星座、裂解、对比面板与 3D 视图边界问题</li>
@@ -250,15 +281,6 @@
           <li>进化树建树前可勾选样本子集；修复分析 B 型后清除或切换亚型时旧树残留；批量分析不再饿死界面、时间趋势改懒加载、群体 dN/dS 改后台预取</li>
         </ul>
       </article>
-      <article>
-        <h3>5.2.0</h3>
-        <p class="rel-title">【重构】位点库换代 Suttie 2019 单源 + 产品减法收口</p>
-        <ul>
-          <li>位点表改为 Suttie 2019 八张实验验证表（297 行）单源；位号统一三套编号帧、换算走双序列比对；位点分级（红橙黄）彻底取消</li>
-          <li>产品减法：重配检测、配方匹配、监测预警、风险评分、突变网络五块整体移除；疫苗匹配去自造评分改按抗原区差异个数挑株</li>
-          <li>进化树不再导入即自动开建，改树页签点「建树」才跑；切换样本提速（比对结果进进程内缓存、选择压力面板挪后台）</li>
-        </ul>
-      </article>
     </div>
   </div>
 </section>
@@ -266,11 +288,15 @@
 <section id="get">
   <div class="wrap">
     <p class="eyebrow">获取安装包</p>
-    <h2>通过腾讯微云下载</h2>
+    <h2>免登录直链下载（备用微云）</h2>
     <p class="section-intro">
-      <a href="https://share.weiyun.com/SevHSQXJ" target="_blank" rel="noopener">share.weiyun.com/SevHSQXJ</a>
+      <strong>推荐直链（免登录）</strong>：
+      <a href="https://github.com/CNIC-ZX/flu-analyzer/releases/download/v6.0.0/FluMutationAnalyzer_v6.0.0.exe" target="_blank" rel="noopener">GitHub Releases 直接下载</a>
+      （<a href="https://github.com/CNIC-ZX/flu-analyzer/releases/tag/v6.0.0" target="_blank" rel="noopener">版本说明</a>）。
+      备用：腾讯微云
+      <a href="https://share.weiyun.com/lj8kANIK" target="_blank" rel="noopener">share.weiyun.com/lj8kANIK</a>
       —— 分享页可匿名打开，能看到文件与大小；<strong>点「普通下载」需用微信或 QQ 扫码登录后</strong>才会开始传输。
-      不便登录（如单位终端管控、无微信/QQ 账号）请邮件联系
+      两条渠道都受单位网络策略影响时请邮件联系
       <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>，注明单位与使用场景。
       下表是本版本安装包的规格与校验值，拿到文件后请先核对完整性。
     </p>
@@ -279,11 +305,11 @@
       <table class="spec">
         <caption class="visually-hidden">安装包规格</caption>
         <tbody>
-          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v5.5.0.exe</td></tr>
-          <tr><th scope="row">版本</th><td>5.5.0</td></tr>
+          <tr><th scope="row">文件名</th><td class="mono">FluMutationAnalyzer_v6.0.0.exe</td></tr>
+          <tr><th scope="row">版本</th><td>6.0.0</td></tr>
           <tr><th scope="row">平台</th><td>Windows 10 / 11 · x64（无 macOS / Linux 版本）</td></tr>
-          <tr><th scope="row">体积</th><td>309,417,786 字节（约 295.08 MiB）</td></tr>
-          <tr><th scope="row">SHA-256</th><td class="mono">e767f6fc5a7ea4527b5d0c07cfc24a0dc0657ab1a4c3867bd6fced5db72c649f</td></tr>
+          <tr><th scope="row">体积</th><td>310,581,091 字节（约 296.19 MiB）</td></tr>
+          <tr><th scope="row">SHA-256</th><td class="mono">033fd2645bb873530d5689ada35c60a9daa92a10bbd65e5f1f7dba9dc406b7aa</td></tr>
           <tr><th scope="row">安装方式</th><td>单文件可执行程序，免安装，双击运行</td></tr>
         </tbody>
       </table>
@@ -292,18 +318,18 @@
         <p><strong>安装包未做代码签名。</strong>首次运行时 Windows SmartScreen 可能弹出「Windows 已保护你的电脑」，这是未签名程序的正常提示，不代表文件被篡改：点击「更多信息」→「仍要运行」即可。部分杀毒软件也可能对 PyInstaller 单文件可执行程序报可疑；如单位有终端管控，请先走信息安全报备流程。</p>
       </div>
       <div class="notice">
-        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v5.5.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
+        <p><strong>文件属性中不含版本信息。</strong>右键「属性 → 详细信息」看不到版本号，请以文件名 <code>FluMutationAnalyzer_v6.0.0.exe</code> 和上表的 SHA-256 为准判断版本与完整性。</p>
       </div>
       <div class="notice">
         <p><strong>校验方法：</strong>在文件所在目录打开 PowerShell 执行
-        <code>Get-FileHash .\FluMutationAnalyzer_v5.5.0.exe -Algorithm SHA256</code>，
+        <code>Get-FileHash .\FluMutationAnalyzer_v6.0.0.exe -Algorithm SHA256</code>，
         结果应与上表逐字符一致。若不一致，请停止运行并邮件告知——说明你拿到的不是这个构建，或文件在传输中损坏。</p>
       </div>
     </div>
   </div>
 </section>
 
-<section id="requirements">
+<section id="requirements" class="alt">
   <div class="wrap">
     <p class="eyebrow">运行环境</p>
     <h2>需要什么，不需要什么</h2>
@@ -322,7 +348,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.5.0</span>
+    <span>FluMutationAnalyzer v6.0.0</span>
     <p class="local-note">
       本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。
     </p>

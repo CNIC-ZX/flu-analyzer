@@ -6,13 +6,15 @@
 <title>更新日志 — FluMutationAnalyzer</title>
 <meta name="description" content="FluMutationAnalyzer 版本更新日志，最近 9 个版本的功能新增与修复要点。">
 <link rel="stylesheet" href="assets/css/site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='12' fill='none' stroke='%230071e3' stroke-width='4' stroke-dasharray='16 6' stroke-linecap='round'/%3E%3C/svg%3E">
+<script src="assets/js/site.js" defer></script>
 </head>
 <body>
 
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v5.5.0</span>
+    <span class="chip">v6.0.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -30,9 +32,32 @@
   </div>
 </div>
 
-<section>
+<section class="alt">
   <div class="wrap prose">
     <div class="rel">
+
+      <article>
+        <h2>6.0.0</h2>
+        <p class="rel-title">【界面重构】双主题新界面 + 多核批量引擎 + 引物库与 3D 结构升级</p>
+        <ul>
+          <li>全新 Apple macOS HIG 视觉体系与浅色/深色双主题：顶部 4 组段式导航（核心分析 / 可视化 / 深度进化 / 实用工具）、内置矢量单色 SVG 图标（零外部依赖）、可自由拖拽的样本栏分割线与全屏自适应欢迎页</li>
+          <li>多核子进程批量分析引擎升级：修复大批量多毒株 FASTA（如 150+ 株）导入时 Windows 4 KB stderr 管道缓冲区死锁导致的界面卡死，大批量导入速度与稳定性显著提升</li>
+          <li>引物检查模块扩充至 74 条权威引物/探针（覆盖 WHO 2021、中国国家流感中心 CNIC、CDC、GB/T 国家标准及同行评审文献），全部附带机器核验的 PMID/DOI/官方来源编号，界面与导出新增可见「来源」列</li>
+          <li>3D 蛋白结构浏览全面增强：基于序列比对的 H3/N2→PDB 精确残基映射、6 类语义色彩标注、浅色/纯白 2× 高清图导出、单链/表面/标签快速切换、NA 初始缩放修复与本地持久化 PDB 缓存</li>
+          <li>修复时间趋势面板热图渲染丢失与颜色条显示问题；群体摘要谱系分布图 Top 12 截断与动态字号，彻底消除多谱系图例与文字重叠</li>
+        </ul>
+      </article>
+
+      <article>
+        <h2>5.5.1</h2>
+        <p class="rel-title">【数据/引文】21 条位点引文复核升级至 verified</p>
+        <ul>
+          <li>复核并升级位点引文映射中 21 条有确切 PMID/DOI 的引文至 verified（现为 465 verified / 9 unverified），同步更新位点表对应 30 行的引用状态</li>
+          <li>消除裂解位点图、批量群体选择压力图的中文字形缺失（豆腐块）警告，以及选择压力面板废弃 API 警告</li>
+          <li>统一批量摘要、报告格式化与建树引擎的 B 型流感判定至单一工具函数，并补充边界单测</li>
+          <li>清理过期文档引用与过时培训手册旧件，同步更新测试载体与文档口径</li>
+        </ul>
+      </article>
 
       <article>
         <h2>5.5.0</h2>
@@ -132,28 +157,6 @@
         </ul>
       </article>
 
-      <article>
-        <h2>4.8.1</h2>
-        <p class="rel-title">【修复】全面代码审查，修复 33 个问题</p>
-        <ul>
-          <li>修复 25 个模块级问题（B 型裂解位点假亚型、dN/dS 路径枚举、信号肽偏移等）</li>
-          <li>突变位点总表 8 项优化：清除重复条目、修复 N9 位点坐标冲突</li>
-          <li>位点数据生成器新上去重校验机制，防止数据源污染</li>
-          <li>耐药规则统一到单一来源</li>
-        </ul>
-      </article>
-
-      <article>
-        <h2>4.8.0</h2>
-        <p class="rel-title">【架构】主窗口渐进式拆分 + 性能优化</p>
-        <ul>
-          <li>新增 WorkerManager 统一管理后台线程生命周期，CacheManager 管理分析结果缓存</li>
-          <li>亚型检测从 O(n×m×L²) 优化为 k-mer 预过滤，消除每次调用重建比对器的开销</li>
-          <li>dN/dS 实现 Nei-Gojobori 多核苷酸路径枚举算法</li>
-          <li>统一抗原位点定义来源，避免多处各存一份</li>
-        </ul>
-      </article>
-
     </div>
 
     <p class="backline">← 回到 <a href="index.html">介绍页</a>，或查看 <a href="guide.html">使用说明</a>。</p>
@@ -164,7 +167,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v5.5.0</span>
+    <span>FluMutationAnalyzer v6.0.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>
