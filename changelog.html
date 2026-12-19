@@ -14,7 +14,7 @@
 <header class="masthead">
   <div class="wrap">
     <a class="wordmark" href="index.html">Flu<span>Mutation</span>Analyzer</a>
-    <span class="chip">v6.0.0</span>
+    <span class="chip">v6.1.0</span>
     <nav aria-label="页面导航">
       <a href="index.html">介绍</a>
       <a href="index.html#capabilities">能力</a>
@@ -35,6 +35,18 @@
 <section class="alt">
   <div class="wrap prose">
     <div class="rel">
+
+      <article>
+        <h2>6.1.0</h2>
+        <p class="rel-title">【新增/修复】分子溯源模块 + H10N3 位点扩充 + 乙型 NA 翻译与进度条修复</p>
+        <ul>
+          <li>新增「分子溯源」分析模块：支持指定目标株与多株候选源头/背景参考株进行全 8 节段 MAFFT 比对，提供同源性热图总览、覆盖度/无重叠披露、宿主/地点/时间自动推断、背景 FASTA 追加、元数据 CSV 往返与 4 页结构化 Excel 报告导出；跨宿主 AA 差异按「本亚型已证实」与「跨亚型参考线索」两层标注，适配浅色/深色双主题</li>
+          <li>位点库由 542 行扩充至 547 行：新增 H10N3 实验验证文献标记 5 条（PB2 E627V/E627K/Q591K、HA R256Q、HA Q198E+V217G）及 4 条机器核验（verified）PMID/DOI 引文</li>
+          <li>修复乙型流感 NA 节段 nt 0 处 100 aa 重叠 NB 读框（首个 '*' 恰在索引 100）被误译为错帧产物的问题，保障乙型 NA 耐药位点检测准确；修复无有效 ORF 序列传入 str 时触发 TypeError 的崩溃</li>
+          <li>修复无 Nextclade 骨架支持的亚型（如 H10N3）、全缓存命中或谱系定位出错时，批量分析进度条停留在 60% 且「重新分析」按钮不解锁的问题</li>
+          <li>适配 Linux 服务器下 MAFFT/IQ-TREE 查找路径与 PDF 导出中文字体回退</li>
+        </ul>
+      </article>
 
       <article>
         <h2>6.0.0</h2>
@@ -167,7 +179,7 @@
   <div class="wrap">
     <span class="sig">国家流感中心 · 赵翔</span>
     <a href="mailto:zhaoxiang@ivdc.chinacdc.cn">zhaoxiang@ivdc.chinacdc.cn</a>
-    <span>FluMutationAnalyzer v6.0.0</span>
+    <span>FluMutationAnalyzer v6.1.0</span>
     <p class="local-note">本页面是软件介绍，不提供在线分析。所有计算在使用者本机完成，待分析序列不上传任何服务。</p>
   </div>
 </footer>
